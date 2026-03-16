@@ -1,5 +1,5 @@
-#asignacion de buses
-#datos
+#asignacion de buses opti
+
 N_VARS = 6  #variables 
 N_REST = 6  #restricciones
 
