@@ -19,7 +19,7 @@ B = [14, 6, 12, 5, 11, 8]  #lado derecho de cada restriccion
 
 M = 100000  # penalizacion Big-M
 N_TOTAL = N_VARS + N_REST + N_REST  # columnas: x + holgura + artificiales
-N_COLS = N_TOTAL + 1                # +1 para el lado derecho (RHS)
+N_COLS = N_TOTAL + 1                # +1 para el lado derecho 
 N_ROWS = N_REST + 1                 # +1 para la fila objetivo
 
 T = [[0.0] * N_COLS for _ in range(N_ROWS)]
